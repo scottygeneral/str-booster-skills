@@ -4,6 +4,8 @@ Turn Claude into an OTA copywriter that writes listings guests actually click: *
 
 Built by **[David Anthony Scott](https://davidanthonyscott.com/?utm_source=github&utm_medium=readme&utm_campaign=ota-copywriter)**: Cornell-certified hospitality strategist, PriceLabs Certified Revenue Manager, and author of *Booked Solid*.
 
+**More free skills:** there are 11 more free Claude skills for hosts. [Get the starter pack by email](https://strbooster.com/?utm_source=github&utm_medium=readme&utm_campaign=ota-copywriter-top#get-the-playbook): all of them in one download, plus a setup checklist.
+
 ---
 
 ## What it does differently
@@ -55,6 +57,14 @@ Paste it into Claude with your listing details. The skill puts the guest's #1 pr
 Claude asks for anything essential that's missing, then delivers ready-to-paste blocks: the title (with alternates), the summary, the description and neighborhood highlights.
 
 **Tip:** paste your current listing too. The skill will catch contradictions and claims that don't match.
+
+---
+
+## Get every free STR Booster skill
+
+Beyond this copywriter, there are 11 more free Claude skills for short-term rental hosts: business brain, brand guide, guest intelligence, listing audit, OTA distribution, marketing plan, weekly pricing check, owner reports and guest messaging.
+
+**[→ Get the starter pack by email](https://strbooster.com/?utm_source=github&utm_medium=readme&utm_campaign=ota-copywriter-pack#get-the-playbook)**: every skill in one download, a setup checklist so you install them in the right order, and one email when a new skill drops. Free, nothing for sale.
 
 ---
 
